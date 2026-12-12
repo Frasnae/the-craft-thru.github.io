@@ -1,0 +1,2 @@
+This page wouldn't be posible with the help of these people who had to endure the pain of having me ask questions
+- [sorey_vt](https://www.twitch.tv/sorey_vt)
