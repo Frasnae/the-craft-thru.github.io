@@ -1,3 +1,8 @@
+:root {
+    --background: #d65b2d;
+    
+}
+
 h1 {
     color: red;
     justify-content: center;
