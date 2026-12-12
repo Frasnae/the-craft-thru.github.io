@@ -7,3 +7,7 @@ h1 {
     color: red;
     justify-content: center;
 }
+
+.emote_size {
+    height: 0.7em;
+}

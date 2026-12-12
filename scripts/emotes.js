@@ -6,7 +6,7 @@ emotes.set(":ptIcon:","images/pt-icon.png");
 const container = document.getElementById("emoted");
 container.innerHTML = container.innerHTML.replaceAll(/:\w+:/g, (match) => {
     if(emotes.has(match)) {
-        return `<img src="${emotes.get(match)}" alt="${match}">`;
+        return `<img class="emote_size" src="${emotes.get(match)}" alt="${match}">`;
     }
     return match;
 })
