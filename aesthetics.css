@@ -20,7 +20,7 @@ h2 {
 }
 
 .emote_size {
-    height: 1em;
+    height: 0.7em;
 }
 
 
@@ -29,11 +29,17 @@ h2 {
     color: var(--titles);
     font-weight: bold;
     text-align: center;
+    font-size: 1.1em;
 
     position: sticky;
-    top: 0px;
+    width: 100%;
+    border-radius: 15px;
     background-color: var(--navBarBackground);
-    padding: 1px;
+
+    border: 1px solid var(--navBarBackground);
+
+    animation: flatten-corners linear both;
+    animation-timeline: scroll();
     
     a{
         font-weight: bold;
@@ -50,6 +56,15 @@ h2 {
         text-decoration: none;
         color: var(--background);
         font-size: 1.1em;
+    }
+}
+
+@keyframes flatten-corners {
+    from {
+        top: 10px;
+    }
+    to {
+        top: 0px;
     }
 }
 
