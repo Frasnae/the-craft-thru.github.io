@@ -1,6 +1,7 @@
 :root {
     --background: #d6af7d;
     --content: #ae3907;
+    --footer: #2f1109;
     --titles: #3f1703;
     --subtitles: #7f2708;
     --text: #2f1109;
@@ -9,6 +10,8 @@
 body {
     background-color: var(--background);
     font-family:'acme', sans-serif;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
 }
 
 h1 {
@@ -25,6 +28,26 @@ h2 {
     height: 0.7em;
 }
 
+footer {
+    align-items: center;
+    text-align: center;
+    color: #FFFFFF;
+    background-color: var(--footer);
+    padding: 0px;
+    padding-bottom: 10px;
+    margin-bottom: -8px;
+
+    a{
+        display: inline-block;
+        background-color: var(--content);
+        color: #FFFFFF; 
+        padding: 10px 20px; 
+        text-decoration: none; 
+        border-radius: 5px; 
+        font-family: sans-serif; 
+        font-weight: bold;
+    }
+}
 
 /* Navigation Bar styling */
 #navBar {
@@ -33,34 +56,26 @@ h2 {
     text-align: center;
     font-size: 1.1em;
 
-    position: sticky;
-    width: 100%;
-    border-radius: 15px;
     background-color: var(--content);
-
+    width: 100%;
     border: 1px solid var(--content);
+    border-radius: 15px;
+    position: sticky;
 
-    animation: flatten-corners linear both;
+    animation: move-up linear both;
     animation-timeline: scroll();
     
     a{
         font-weight: bold;
-    }
-    a:link {
-        text-decoration: none;
         color: var(--titles);
-    }
-    a:visited {
         text-decoration: none;
-        color: var(--titles);
     }
     a:hover{
-        text-decoration: none;
         color: var(--background);
         font-size: 1.1em;
     }
 }
-@keyframes flatten-corners {
+@keyframes move-up {
     from {
         top: 10px;
     }
