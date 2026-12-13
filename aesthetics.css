@@ -1,13 +1,59 @@
 :root {
-    --background: #d65b2d;
-    
+    --background: #d6af7d;
+    --navBarBackground: #ae3907;
+    --titles: #3f1703;
+    --subtitles: #7f2708;
+}
+
+body {
+    background-color: var(--background);
 }
 
 h1 {
-    color: red;
+    color: var(--titles);
+    justify-content: center;
+}
+
+h2 {
+    color: var(--subtitles);
     justify-content: center;
 }
 
 .emote_size {
-    height: 0.7em;
+    height: 1em;
+}
+
+
+/* Navigation Bar styling */
+#navBar {
+    color: var(--titles);
+    font-weight: bold;
+    text-align: center;
+
+    position: sticky;
+    top: 0px;
+    background-color: var(--navBarBackground);
+    padding: 1px;
+    
+    a{
+        font-weight: bold;
+    }
+    a:link {
+        text-decoration: none;
+        color: var(--titles);
+    }
+    a:visited {
+        text-decoration: none;
+        color: var(--titles);
+    }
+    a:hover{
+        text-decoration: none;
+        color: var(--background);
+        font-size: 1.1em;
+    }
+}
+
+/* Headers */
+#header {
+    text-align: center;
 }
