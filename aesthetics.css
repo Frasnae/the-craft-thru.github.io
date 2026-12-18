@@ -24,10 +24,6 @@ h2 {
     justify-content: center;
 }
 
-.emote_size {
-    height: 0.7em;
-}
-
 footer {
     align-items: center;
     text-align: center;
@@ -94,4 +90,8 @@ footer {
 #contents {
     color: var(--text);
     padding: 0% 5% 0% 5%;
+}
+
+.emote_size {
+    height: 0.7em;
 }
